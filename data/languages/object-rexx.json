@@ -1,0 +1,19 @@
+{
+  "name": "Object REXX",
+  "aliases": [
+    "Open Object REXX",
+    "OOR"
+  ],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 1994,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "object-rexx",
+    "code": "say \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

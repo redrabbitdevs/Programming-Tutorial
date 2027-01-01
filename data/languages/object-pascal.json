@@ -1,0 +1,16 @@
+{
+  "name": "Object Pascal",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 1988,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "pascal",
+    "code": "program Hello;\nbegin\n  WriteLn('Hello, World!');\nend.\n"
+  },
+  "pageStatus": "planned"
+}

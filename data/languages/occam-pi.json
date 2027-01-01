@@ -1,0 +1,19 @@
+{
+  "name": "Occam-Pi",
+  "aliases": [
+    "Occam π",
+    "Occam Pi"
+  ],
+  "paradigms": [
+    "concurrent",
+    "imperative"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "occam-pi",
+    "code": "SEQ\n  \"Hello, World!\" @#\n"
+  },
+  "pageStatus": "planned"
+}
