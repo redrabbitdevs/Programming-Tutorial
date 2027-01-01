@@ -1,0 +1,17 @@
+{
+  "name": "Netwide Assembler",
+  "aliases": [
+    "NASM"
+  ],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 1999,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "nasm",
+    "code": "section .text\n  global _start\n\n_start:\n  mov eax, 4\n  mov ebx, 1\n  mov ecx, msg\n  mov edx, len\n  int 0x80\n\nsection .data\n  msg db \"Hello, World!\", 10\n  len equ $ - msg\n"
+  },
+  "pageStatus": "planned"
+}

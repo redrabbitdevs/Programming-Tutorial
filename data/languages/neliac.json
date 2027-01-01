@@ -1,0 +1,17 @@
+{
+  "name": "NELIAC",
+  "aliases": [
+    "NELIAC-77"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1966,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "neliac",
+    "code": "BEGIN\n  WRITE('Hello, World!')\nEND\n"
+  },
+  "pageStatus": "planned"
+}

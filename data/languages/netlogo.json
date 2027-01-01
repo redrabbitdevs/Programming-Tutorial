@@ -1,0 +1,16 @@
+{
+  "name": "NetLogo",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 2001,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "netlogo",
+    "code": "show \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

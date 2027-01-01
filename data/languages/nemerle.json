@@ -1,0 +1,16 @@
+{
+  "name": "Nemerle",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "functional"
+  ],
+  "year": 2007,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "java",
+    "code": "class Hello {\n  public static void main(String[] args) {\n    println(\"Hello, World!\");\n  }\n}\n"
+  },
+  "pageStatus": "planned"
+}
