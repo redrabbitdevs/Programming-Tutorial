@@ -1,0 +1,17 @@
+{
+  "name": "Squeak",
+  "aliases": [
+    "Squeak Smalltalk"
+  ],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "smalltalk",
+    "code": "Transcript show: 'Hello, World!'; cr\n"
+  },
+  "pageStatus": "planned"
+}

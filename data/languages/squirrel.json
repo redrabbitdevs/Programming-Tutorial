@@ -1,0 +1,16 @@
+{
+  "name": "Squirrel",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 2002,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "squirrel",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Snap!",
+  "aliases": [],
+  "paradigms": [
+    "visual",
+    "procedural"
+  ],
+  "year": 2013,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "snap",
+    "code": "when green flag clicked\nsay [Hello, World!] for 2 seconds\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "SPS",
+  "aliases": [
+    "IBM 1401 Symbolic Programming System"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1962,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "sps",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

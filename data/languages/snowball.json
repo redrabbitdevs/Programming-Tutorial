@@ -1,0 +1,15 @@
+{
+  "name": "Snowball",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "snowball",
+    "code": "// Snowball — stemmer description language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

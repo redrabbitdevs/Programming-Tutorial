@@ -1,0 +1,17 @@
+{
+  "name": "SOL",
+  "aliases": [
+    "Secure Operations Language"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2010,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "sol",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
