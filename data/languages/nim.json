@@ -1,0 +1,17 @@
+{
+  "name": "Nim",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented",
+    "functional"
+  ],
+  "year": 2008,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "nim",
+    "code": "echo \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Not eXactly C",
+  "aliases": [
+    "NWC"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "c",
+    "code": "printf(\"Hello, World!\\n\");\n"
+  },
+  "pageStatus": "planned"
+}

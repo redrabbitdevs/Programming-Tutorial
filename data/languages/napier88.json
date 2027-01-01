@@ -1,0 +1,17 @@
+{
+  "name": "Napier88",
+  "aliases": [
+    "Napier 88"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1983,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "napier88",
+    "code": "PRINT \"Hello, World!\";\n"
+  },
+  "pageStatus": "planned"
+}

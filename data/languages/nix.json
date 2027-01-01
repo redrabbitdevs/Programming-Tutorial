@@ -1,0 +1,16 @@
+{
+  "name": "Nix",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "declarative"
+  ],
+  "year": 2003,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "nix",
+    "code": "\"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

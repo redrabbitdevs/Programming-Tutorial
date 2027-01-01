@@ -1,0 +1,17 @@
+{
+  "name": "Net.Data",
+  "aliases": [
+    "ND"
+  ],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "net-data",
+    "code": "PRINT \"Hello, World!\";\n"
+  },
+  "pageStatus": "planned"
+}
