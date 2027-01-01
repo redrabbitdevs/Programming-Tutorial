@@ -1,0 +1,16 @@
+{
+  "name": "SQR",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "declarative"
+  ],
+  "year": 1975,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "sqr",
+    "code": "BEGIN-PROGRAM\n  PUT 'Hello, World!'\nEND-PROGRAM\n"
+  },
+  "pageStatus": "planned"
+}
