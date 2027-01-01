@@ -1,0 +1,15 @@
+{
+  "name": ".QL",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "dot-ql",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

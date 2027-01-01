@@ -1,0 +1,16 @@
+{
+  "name": "QtScript",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "javascript",
+    "code": "print(\"Hello, World!\");\n"
+  },
+  "pageStatus": "planned"
+}

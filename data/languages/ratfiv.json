@@ -1,0 +1,15 @@
+{
+  "name": "Ratfiv",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1974,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "ratfiv",
+    "code": "printf(\"Hello, World!\\n\");\n"
+  },
+  "pageStatus": "planned"
+}

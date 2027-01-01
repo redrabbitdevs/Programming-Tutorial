@@ -1,0 +1,19 @@
+{
+  "name": "Racket",
+  "aliases": [
+    "PLT Scheme"
+  ],
+  "paradigms": [
+    "functional",
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "racket",
+    "code": "#lang racket\n(displayln \"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

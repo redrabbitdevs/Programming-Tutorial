@@ -1,0 +1,15 @@
+{
+  "name": "Qalb",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "qalb",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
