@@ -1,0 +1,16 @@
+{
+  "name": "PureScript",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "declarative"
+  ],
+  "year": 2014,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "purescript",
+    "code": "module Main where\n\nmain = print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

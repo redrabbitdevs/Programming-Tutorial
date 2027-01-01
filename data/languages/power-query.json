@@ -1,0 +1,18 @@
+{
+  "name": "Power Query M",
+  "aliases": [
+    "M Formula language"
+  ],
+  "paradigms": [
+    "functional",
+    "declarative"
+  ],
+  "year": 2015,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "power-query",
+    "code": "let\n    message = \"Hello, World!\"\nin\n    message\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Protel",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1988,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "protel",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

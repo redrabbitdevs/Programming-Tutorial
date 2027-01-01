@@ -1,0 +1,16 @@
+{
+  "name": "PowerBASIC",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "powerbasic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

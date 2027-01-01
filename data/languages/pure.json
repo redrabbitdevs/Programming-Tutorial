@@ -1,0 +1,16 @@
+{
+  "name": "Pure",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "declarative"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "pure",
+    "code": "fn main() = print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PALASM",
+  "aliases": [],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "palasm",
+    "code": "// PALASM — PAL programmable-logic assembly, no console idiom\n// best-effort placeholder\n"
+  },
+  "pageStatus": "planned"
+}

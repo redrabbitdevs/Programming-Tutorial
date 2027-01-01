@@ -1,0 +1,16 @@
+{
+  "name": "PureBasic",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1999,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "purebasic",
+    "code": "Print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
