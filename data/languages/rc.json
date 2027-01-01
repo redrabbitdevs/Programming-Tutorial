@@ -1,0 +1,17 @@
+{
+  "name": "Rc",
+  "aliases": [
+    "rc"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1989,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "rc",
+    "code": "echo \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

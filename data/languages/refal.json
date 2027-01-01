@@ -1,0 +1,15 @@
+{
+  "name": "REFAL",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 1976,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "refal",
+    "code": "(print \"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

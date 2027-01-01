@@ -1,0 +1,18 @@
+{
+  "name": "REBOL",
+  "aliases": [
+    "Revolution"
+  ],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "rebol",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
