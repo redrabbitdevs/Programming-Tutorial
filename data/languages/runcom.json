@@ -1,0 +1,15 @@
+{
+  "name": "RUNCOM",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1965,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "runcom",
+    "code": "// RUNCOM — CTSS batch scripting language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

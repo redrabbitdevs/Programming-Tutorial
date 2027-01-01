@@ -1,0 +1,15 @@
+{
+  "name": "SysQuake",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2010,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "sysquake",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

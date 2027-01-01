@@ -1,0 +1,16 @@
+{
+  "name": "Quartz Composer",
+  "aliases": [],
+  "paradigms": [
+    "visual",
+    "procedural"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "quartz-composer",
+    "code": "// Quartz Composer — node-graph environment, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

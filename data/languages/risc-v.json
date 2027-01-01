@@ -1,0 +1,15 @@
+{
+  "name": "RISC-V",
+  "aliases": [],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 2010,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "risc-v",
+    "code": "// RISC-V — machine-level ISA, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "SPARQL",
+  "aliases": [
+    "SPARQL Protocol and RDF Query Language"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2008,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "sparql",
+    "code": "SELECT ?greeting WHERE { ?s ?p ?greeting . }\n"
+  },
+  "pageStatus": "planned"
+}

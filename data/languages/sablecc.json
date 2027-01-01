@@ -1,0 +1,15 @@
+{
+  "name": "SableCC",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1999,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "sablecc",
+    "code": "// SableCC — parser generator specification language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

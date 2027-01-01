@@ -1,0 +1,16 @@
+{
+  "name": "SystemVerilog",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "system-verilog",
+    "code": "module top;\n  initial $display(\"Hello, World!\");\nendmodule\n"
+  },
+  "pageStatus": "planned"
+}
