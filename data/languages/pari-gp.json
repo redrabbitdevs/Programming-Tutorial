@@ -1,0 +1,19 @@
+{
+  "name": "PARI/GP",
+  "aliases": [
+    "PARI",
+    "GP",
+    "gp"
+  ],
+  "paradigms": [
+    "imperative"
+  ],
+  "year": 1989,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "pari-gp",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

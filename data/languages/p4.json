@@ -1,0 +1,15 @@
+{
+  "name": "P4",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "p4",
+    "code": "rule \"hello\"\n  when true\n  print \"Hello, World!\"\nend rule\n"
+  },
+  "pageStatus": "planned"
+}

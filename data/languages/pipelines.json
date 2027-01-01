@@ -1,0 +1,16 @@
+{
+  "name": "Pipelines",
+  "aliases": [],
+  "paradigms": [
+    "concurrent",
+    "dataflow"
+  ],
+  "year": 1975,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "pipelines",
+    "code": "output \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

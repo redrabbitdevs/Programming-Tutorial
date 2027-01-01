@@ -1,0 +1,17 @@
+{
+  "name": "PeopleCode",
+  "aliases": [
+    "PeopleSoft PeopleCode"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1992,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "peoplecode",
+    "code": "Message(\"Hello, World!\");\n"
+  },
+  "pageStatus": "planned"
+}

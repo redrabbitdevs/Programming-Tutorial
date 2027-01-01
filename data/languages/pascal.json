@@ -1,0 +1,17 @@
+{
+  "name": "Pascal",
+  "aliases": [
+    "Turbo Pascal"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1970,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "pascal",
+    "code": "program Hello;\nbegin\n  WriteLn('Hello, World!');\nend.\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "PCF",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "pcf",
+    "code": "let rec main () = print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
