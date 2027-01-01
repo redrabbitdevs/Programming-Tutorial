@@ -1,0 +1,16 @@
+{
+  "name": "PowerBuilder",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 1991,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "powerbuilder",
+    "code": "// PowerBuilder 4GL — event-driven GUI language, no console idiom\n// MessageBox(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

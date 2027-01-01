@@ -1,0 +1,16 @@
+{
+  "name": "PortablE",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "portable",
+    "code": "WriteLn(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Pony",
+  "aliases": [],
+  "paradigms": [
+    "concurrent",
+    "object-oriented"
+  ],
+  "year": 2015,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "pony",
+    "code": "actor Main:\n  new main:\n    println(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

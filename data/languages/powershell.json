@@ -1,0 +1,16 @@
+{
+  "name": "PowerShell",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 2006,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "powershell",
+    "code": "Write-Host \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
