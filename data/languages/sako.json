@@ -1,0 +1,15 @@
+{
+  "name": "SAKO",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "sako",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
