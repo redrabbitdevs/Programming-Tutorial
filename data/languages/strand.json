@@ -1,0 +1,15 @@
+{
+  "name": "Strand",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 2015,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "strand",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

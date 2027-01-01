@@ -1,0 +1,16 @@
+{
+  "name": "Stata",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "functional"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "stata",
+    "code": "display \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

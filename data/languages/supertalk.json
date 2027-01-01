@@ -1,0 +1,16 @@
+{
+  "name": "SuperTalk",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1988,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "supertalk",
+    "code": "say \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

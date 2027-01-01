@@ -1,0 +1,15 @@
+{
+  "name": "S/SL",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1989,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "s-sl",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

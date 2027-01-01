@@ -1,0 +1,17 @@
+{
+  "name": "SuperCollider",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "supercollider",
+    "code": "\"Hello, World!\".postln\n"
+  },
+  "pageStatus": "planned"
+}

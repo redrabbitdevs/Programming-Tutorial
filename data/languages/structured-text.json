@@ -1,0 +1,17 @@
+{
+  "name": "Structured Text",
+  "aliases": [
+    "ST"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1993,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "structured-text",
+    "code": "PRAGMA TEXT_OUTPUT(\"Hello, World!\");\n"
+  },
+  "pageStatus": "planned"
+}
