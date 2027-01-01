@@ -1,0 +1,15 @@
+{
+  "name": "Nord",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2020,
+  "era": "2020s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "nord",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Nu",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "imperative"
+  ],
+  "year": 2022,
+  "era": "2020s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "nu",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

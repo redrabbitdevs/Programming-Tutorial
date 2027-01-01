@@ -1,0 +1,17 @@
+{
+  "name": "Not Quite C",
+  "aliases": [
+    "NQC"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "c",
+    "code": "printf(\"Hello, World!\\n\");\n"
+  },
+  "pageStatus": "planned"
+}

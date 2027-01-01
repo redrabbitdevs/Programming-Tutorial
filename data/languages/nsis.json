@@ -1,0 +1,17 @@
+{
+  "name": "Nullsoft Scriptable Install System",
+  "aliases": [
+    "NSIS"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1999,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "nsis",
+    "code": "Section\n  MessageBox \"Hello, World!\" MB_OK\nSectionEnd\n"
+  },
+  "pageStatus": "planned"
+}
