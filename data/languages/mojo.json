@@ -1,0 +1,16 @@
+{
+  "name": "Mojo",
+  "aliases": [],
+  "paradigms": [
+    "imperative",
+    "object-oriented"
+  ],
+  "year": 2023,
+  "era": "2020s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "mojo",
+    "code": "fn main(): Void\n    print(\"Hello, World!\")\nend fn\n"
+  },
+  "pageStatus": "planned"
+}

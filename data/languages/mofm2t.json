@@ -1,0 +1,17 @@
+{
+  "name": "MOFM2T",
+  "aliases": [
+    "MOF Model to Text Transformation Language"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "mofm2t",
+    "code": "template hello()\n{\n  << \"Hello, World!\" >>\n}\n"
+  },
+  "pageStatus": "planned"
+}
