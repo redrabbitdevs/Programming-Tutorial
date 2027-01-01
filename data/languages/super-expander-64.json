@@ -1,0 +1,15 @@
+{
+  "name": "Super Expander 64",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1983,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "super-expander-64",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

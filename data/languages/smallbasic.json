@@ -1,0 +1,15 @@
+{
+  "name": "SmallBASIC",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2010,
+  "era": "2010s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "smallbasic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

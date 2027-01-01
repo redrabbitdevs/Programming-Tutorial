@@ -1,0 +1,15 @@
+{
+  "name": "SdlBasic",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2012,
+  "era": "2010s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "sdlbasic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
