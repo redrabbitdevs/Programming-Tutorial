@@ -1,0 +1,17 @@
+{
+  "name": "JCL",
+  "aliases": [
+    "Job Control Language"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1966,
+  "era": "1960s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "jcl",
+    "code": "//HELLO   JOB (0000),'HELLO',CLASS=A\n//STEP1   EXEC PGM=IKJEFT01\n//SYSTSPRT DD SYSOUT=*\n//SYSTIN   DD *\n S P 'Hello, World!'\n/*"
+  },
+  "pageStatus": "planned"
+}

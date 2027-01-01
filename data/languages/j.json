@@ -1,0 +1,16 @@
+{
+  "name": "J",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "declarative"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "j",
+    "code": "»'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}

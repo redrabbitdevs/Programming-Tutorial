@@ -1,0 +1,15 @@
+{
+  "name": "Janus (time-reversible computing)",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 2019,
+  "era": "2010s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "janus-time-reversible",
+    "code": "print(\"Hello, World!\")"
+  },
+  "pageStatus": "planned"
+}
