@@ -1,0 +1,16 @@
+{
+  "name": "PL/B",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1973,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "pl-b",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
