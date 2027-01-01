@@ -1,0 +1,18 @@
+{
+  "name": "Oberon",
+  "aliases": [
+    "Oberon-2"
+  ],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1988,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "oberon",
+    "code": "MODULE Hello;\nBEGIN\n  WriteLn(\"Hello, World!\")\nEND Hello.\n"
+  },
+  "pageStatus": "planned"
+}
