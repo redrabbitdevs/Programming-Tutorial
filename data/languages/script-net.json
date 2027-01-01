@@ -1,0 +1,16 @@
+{
+  "name": "Script.NET",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1998,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "c",
+    "code": "Console.WriteLine(\"Hello, World!\");\n"
+  },
+  "pageStatus": "planned"
+}
