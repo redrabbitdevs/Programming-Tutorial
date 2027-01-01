@@ -1,0 +1,19 @@
+{
+  "name": "MIRC Scripting Language",
+  "aliases": [
+    "MSL",
+    "MIRC scripting",
+    "mIRC scripting"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1997,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "mirc",
+    "code": "//echo -a Hello, World!\n"
+  },
+  "pageStatus": "planned"
+}
