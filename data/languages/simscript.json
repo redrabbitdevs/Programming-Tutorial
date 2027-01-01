@@ -1,0 +1,15 @@
+{
+  "name": "SIMSCRIPT",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1959,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "simscript",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
