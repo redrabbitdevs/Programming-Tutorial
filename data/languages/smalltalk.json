@@ -1,0 +1,17 @@
+{
+  "name": "Smalltalk",
+  "aliases": [
+    "Smalltalk-80"
+  ],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1972,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "smalltalk",
+    "code": "Transcript showCr: 'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}

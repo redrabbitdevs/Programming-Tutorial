@@ -1,0 +1,19 @@
+{
+  "name": "Simula",
+  "aliases": [
+    "Simula 67",
+    "Simula 64"
+  ],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 1967,
+  "era": "1960s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "simula",
+    "code": "TEXT := 'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}
