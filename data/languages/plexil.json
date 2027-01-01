@@ -1,0 +1,16 @@
+{
+  "name": "PLEXIL",
+  "aliases": [],
+  "paradigms": [
+    "declarative",
+    "logic"
+  ],
+  "year": 2003,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "xml",
+    "code": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<plan name=\"hello\" type=\"activity\">\n  <step name=\"greet\" type=\"operation\">\n    <effect>print(\"Hello, World!\")</effect>\n  </step>\n</plan>\n"
+  },
+  "pageStatus": "planned"
+}

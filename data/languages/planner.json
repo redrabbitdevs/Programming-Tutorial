@@ -1,0 +1,18 @@
+{
+  "name": "Planner",
+  "aliases": [
+    "PLANNER"
+  ],
+  "paradigms": [
+    "logic",
+    "declarative"
+  ],
+  "year": 1969,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "planner",
+    "code": "(THOUGHT\n  (PRINTEX \"Hello, World!\"))\n"
+  },
+  "pageStatus": "planned"
+}

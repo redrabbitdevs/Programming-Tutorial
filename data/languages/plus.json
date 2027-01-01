@@ -1,0 +1,16 @@
+{
+  "name": "Plus",
+  "aliases": [],
+  "paradigms": [
+    "array",
+    "declarative"
+  ],
+  "year": 1975,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "plus",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "PLEX",
+  "aliases": [],
+  "paradigms": [
+    "dataflow",
+    "concurrent"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "plex",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
