@@ -1,0 +1,15 @@
+{
+  "name": "POV-Ray SDL",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1991,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "pov-ray-sdl",
+    "code": "// POV-Ray SDL scene description — no console idiom\ntext {\n  ttf \"arial\" \"Hello, World!\" 1\n  scale 0.5\n}\n"
+  },
+  "pageStatus": "planned"
+}

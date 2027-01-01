@@ -1,0 +1,16 @@
+{
+  "name": "POP-2",
+  "aliases": [],
+  "paradigms": [
+    "imperative",
+    "procedural"
+  ],
+  "year": 1977,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "pop-2",
+    "code": "[\"Hello, World!\"] print\n"
+  },
+  "pageStatus": "planned"
+}

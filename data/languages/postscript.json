@@ -1,0 +1,16 @@
+{
+  "name": "PostScript",
+  "aliases": [],
+  "paradigms": [
+    "declarative",
+    "functional"
+  ],
+  "year": 1982,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "postscript",
+    "code": "/(Helvetica) findfont 12 scalefont setfont\n100 100 moveto\n(Hello, World!) show\n"
+  },
+  "pageStatus": "planned"
+}
