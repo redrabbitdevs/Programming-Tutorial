@@ -1,0 +1,15 @@
+{
+  "name": "P",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1972,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "p",
+    "code": "PROGRAM Hello\nBEGIN\n  WRITELN(\"Hello, World!\")\nEND.\n"
+  },
+  "pageStatus": "planned"
+}

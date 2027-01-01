@@ -1,0 +1,18 @@
+{
+  "name": "P′′",
+  "aliases": [
+    "P-prime",
+    "P double prime"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "p-prime",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

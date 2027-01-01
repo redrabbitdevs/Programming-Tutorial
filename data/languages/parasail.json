@@ -1,0 +1,16 @@
+{
+  "name": "ParaSail",
+  "aliases": [],
+  "paradigms": [
+    "concurrent",
+    "procedural"
+  ],
+  "year": 2009,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "parasail",
+    "code": "print(\"Hello, World!\");\n"
+  },
+  "pageStatus": "planned"
+}

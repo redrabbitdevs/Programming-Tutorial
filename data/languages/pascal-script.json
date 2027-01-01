@@ -1,0 +1,17 @@
+{
+  "name": "Pascal Script",
+  "aliases": [
+    "PascalScript"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1997,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "pascal",
+    "code": "procedure Hello;\nbegin\n  WriteLn('Hello, World!');\nend.\n"
+  },
+  "pageStatus": "planned"
+}
