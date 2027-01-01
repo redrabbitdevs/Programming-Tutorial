@@ -1,0 +1,15 @@
+{
+  "name": "LIS",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lis",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

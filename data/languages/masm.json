@@ -1,0 +1,17 @@
+{
+  "name": "MASM",
+  "aliases": [
+    "Microsoft Macro Assembler"
+  ],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 1981,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "masm",
+    "code": ".model small\n.data\n  msg db 'Hello, World!', 13, 10, '$'\n.code\nmain proc\n  mov ah, 09h\n  lea dx, msg\n  int 21h\n  mov ah, 4Ch\n  int 21h\nmain endp\nend main\n"
+  },
+  "pageStatus": "planned"
+}

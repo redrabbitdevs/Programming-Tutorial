@@ -1,0 +1,15 @@
+{
+  "name": "Modelica",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "modelica",
+    "code": "model HelloWorld\n  parameter String msg = \"Hello, World!\";\n  output String out = msg;\nend HelloWorld;\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Mary",
+  "aliases": [
+    "Mary/2"
+  ],
+  "paradigms": [
+    "imperative",
+    "procedural",
+    "functional"
+  ],
+  "year": 1974,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "mary",
+    "code": "BEGIN\n   WRITE 'Hello, World!';\nEND\n"
+  },
+  "pageStatus": "planned"
+}

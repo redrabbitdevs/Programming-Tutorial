@@ -1,0 +1,17 @@
+{
+  "name": "Microsoft Level III BASIC",
+  "aliases": [
+    "Level III BASIC"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1983,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "basic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

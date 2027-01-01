@@ -1,0 +1,15 @@
+{
+  "name": "Klerer-May System",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 1968,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "klerer-may-system",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

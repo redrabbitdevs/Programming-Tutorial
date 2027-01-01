@@ -1,0 +1,17 @@
+{
+  "name": "Luau",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural",
+    "functional"
+  ],
+  "year": 2017,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "luau",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

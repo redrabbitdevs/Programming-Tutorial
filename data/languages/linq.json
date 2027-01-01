@@ -1,0 +1,18 @@
+{
+  "name": "LINQ",
+  "aliases": [
+    "Language Integrated Query"
+  ],
+  "paradigms": [
+    "declarative",
+    "functional"
+  ],
+  "year": 2007,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "csharp",
+    "code": "using System;\nvar words = new[] { \"Hello\", \"World!\" };\nConsole.WriteLine(words.Aggregate((a, b) => a + \" \" + b));\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mouse",
+  "aliases": [
+    "MUSYS"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "mouse",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

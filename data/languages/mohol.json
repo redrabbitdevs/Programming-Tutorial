@@ -1,0 +1,17 @@
+{
+  "name": "Mohol",
+  "aliases": [
+    "Mohol language family"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "mohol",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

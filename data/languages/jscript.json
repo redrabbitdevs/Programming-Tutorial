@@ -1,0 +1,17 @@
+{
+  "name": "JScript",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative",
+    "functional"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "javascript",
+    "code": "WScript.Echo(\"Hello, World!\")"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Modula",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1975,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "modula",
+    "code": "MODULE Main;\nBEGIN\n  WriteLn('Hello, World!')\nEND Main.\n"
+  },
+  "pageStatus": "planned"
+}

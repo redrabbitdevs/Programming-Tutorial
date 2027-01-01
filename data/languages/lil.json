@@ -1,0 +1,17 @@
+{
+  "name": "LIL",
+  "aliases": [
+    "Little Implementation Language"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lil",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

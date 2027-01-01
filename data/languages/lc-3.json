@@ -1,0 +1,17 @@
+{
+  "name": "LC-3",
+  "aliases": [
+    "Little Computer 3"
+  ],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 2003,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lc-3",
+    "code": ".ORIG x3000\nLEA R0, msg\nBRnzp EXIT\nEXIT: HALT\nmsg: .STRINGZ \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "JScript .NET",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative",
+    "functional"
+  ],
+  "year": 2002,
+  "era": "2000s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "javascript",
+    "code": "using System;\nConsole.WriteLine(\"Hello, World!\");"
+  },
+  "pageStatus": "planned"
+}

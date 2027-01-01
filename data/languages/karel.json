@@ -1,0 +1,16 @@
+{
+  "name": "Karel",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1983,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "karel",
+    "code": "BEGIN\n  MOVE\n  TURNLEFT\nEND\n"
+  },
+  "pageStatus": "planned"
+}

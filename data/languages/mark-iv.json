@@ -1,0 +1,18 @@
+{
+  "name": "MARK-IV",
+  "aliases": [
+    "Mark IV",
+    "VISION:BUILDER"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1967,
+  "era": "1960s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "mark-iv",
+    "code": "PRINT 'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}

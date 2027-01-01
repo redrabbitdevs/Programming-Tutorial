@@ -1,0 +1,18 @@
+{
+  "name": "JOVIAL",
+  "aliases": [
+    "JOVIAL-I"
+  ],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1959,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "jovial",
+    "code": "BEGIN\nPRINTLIST 'Hello, World!'\nEND"
+  },
+  "pageStatus": "planned"
+}

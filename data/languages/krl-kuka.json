@@ -1,0 +1,18 @@
+{
+  "name": "KRL (KUKA Robot Language)",
+  "aliases": [
+    "KUKA Robot Language"
+  ],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "krl",
+    "code": "DEF ROUTINE MAIN()\n  RPRINT(\"Hello, World!\")\nENDROUTINE MAIN\n"
+  },
+  "pageStatus": "planned"
+}

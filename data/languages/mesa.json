@@ -1,0 +1,16 @@
+{
+  "name": "Mesa",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1977,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "mesa",
+    "code": "WRITE(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

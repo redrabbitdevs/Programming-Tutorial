@@ -1,0 +1,16 @@
+{
+  "name": "Join Java",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "imperative"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "join-java",
+    "code": "System.out.println(\"Hello, World!\");"
+  },
+  "pageStatus": "planned"
+}

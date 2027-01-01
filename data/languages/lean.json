@@ -1,0 +1,17 @@
+{
+  "name": "Lean",
+  "aliases": [
+    "Lean 4"
+  ],
+  "paradigms": [
+    "logic"
+  ],
+  "year": 2013,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "lean",
+    "code": "#eval \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

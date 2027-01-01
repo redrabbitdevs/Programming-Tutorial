@@ -1,0 +1,15 @@
+{
+  "name": "Lithe",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2022,
+  "era": "2020s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "lithe",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

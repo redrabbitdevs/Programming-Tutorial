@@ -1,0 +1,15 @@
+{
+  "name": "Joule",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "joule",
+    "code": "print(\"Hello, World!\")"
+  },
+  "pageStatus": "planned"
+}

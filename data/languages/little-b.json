@@ -1,0 +1,17 @@
+{
+  "name": "Little b",
+  "aliases": [
+    "Little-b"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2010,
+  "era": "2010s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "little-b",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

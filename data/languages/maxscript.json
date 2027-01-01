@@ -1,0 +1,17 @@
+{
+  "name": "MAXScript",
+  "aliases": [
+    "MaxScript"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1997,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "maxscript",
+    "code": "print \"Hello, World!\\n\"\n"
+  },
+  "pageStatus": "planned"
+}

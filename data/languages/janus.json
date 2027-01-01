@@ -1,0 +1,16 @@
+{
+  "name": "Janus",
+  "aliases": [],
+  "paradigms": [
+    "concurrent",
+    "logic"
+  ],
+  "year": 1987,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "janus",
+    "code": "print(\"Hello, World!\")"
+  },
+  "pageStatus": "planned"
+}

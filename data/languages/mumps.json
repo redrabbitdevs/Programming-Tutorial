@@ -1,0 +1,18 @@
+{
+  "name": "MUMPS",
+  "aliases": [
+    "M",
+    "M: Unified MUMPS"
+  ],
+  "paradigms": [
+    "imperative"
+  ],
+  "year": 1966,
+  "era": "1960s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "mumps",
+    "code": "WRITE \"Hello, World!\"\nQUIT\n"
+  },
+  "pageStatus": "planned"
+}

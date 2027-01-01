@@ -1,0 +1,16 @@
+{
+  "name": "JASS",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 2002,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "jass",
+    "code": "call DisplayText(\"Hello, World!\")"
+  },
+  "pageStatus": "planned"
+}

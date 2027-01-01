@@ -1,0 +1,18 @@
+{
+  "name": "Kent Recursive Calculator",
+  "aliases": [
+    "KRC"
+  ],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1977,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "krc",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

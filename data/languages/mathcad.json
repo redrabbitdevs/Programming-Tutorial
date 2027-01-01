@@ -1,0 +1,17 @@
+{
+  "name": "Mathcad",
+  "aliases": [
+    "Mathcad Prime"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1986,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "mathcad",
+    "code": "s := \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

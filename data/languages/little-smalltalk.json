@@ -1,0 +1,15 @@
+{
+  "name": "Little Smalltalk",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "smalltalk",
+    "code": "Transcript showCr: 'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}

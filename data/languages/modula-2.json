@@ -1,0 +1,17 @@
+{
+  "name": "Modula-2",
+  "aliases": [
+    "Modula 2"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "modula-2",
+    "code": "MODULE Main;\nBEGIN\n  WriteLn('Hello, World!')\nEND Main.\n"
+  },
+  "pageStatus": "planned"
+}

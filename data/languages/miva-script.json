@@ -1,0 +1,17 @@
+{
+  "name": "MIVA Script",
+  "aliases": [
+    "Miva Script"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "miva-script",
+    "code": "_code\n  write \"Hello, World!\";\n_end\n"
+  },
+  "pageStatus": "planned"
+}

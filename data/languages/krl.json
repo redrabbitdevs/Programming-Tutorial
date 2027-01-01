@@ -1,0 +1,16 @@
+{
+  "name": "KRL",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "krl",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

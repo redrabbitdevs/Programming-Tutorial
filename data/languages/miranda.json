@@ -1,0 +1,15 @@
+{
+  "name": "Miranda",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "miranda",
+    "code": "main = putString \"Hello, World!\\n\"\n"
+  },
+  "pageStatus": "planned"
+}

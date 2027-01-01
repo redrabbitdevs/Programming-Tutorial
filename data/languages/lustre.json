@@ -1,0 +1,16 @@
+{
+  "name": "Lustre",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "declarative"
+  ],
+  "year": 1987,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lustre",
+    "code": "node hello() returns (o: string);\no := \"Hello, World!\";\nend node;\n"
+  },
+  "pageStatus": "planned"
+}

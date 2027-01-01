@@ -1,0 +1,16 @@
+{
+  "name": "LilyPond",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "declarative"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "lilypond",
+    "code": "\\text \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

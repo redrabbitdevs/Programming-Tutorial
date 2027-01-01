@@ -1,0 +1,15 @@
+{
+  "name": "Malbolge",
+  "aliases": [],
+  "paradigms": [
+    "imperative"
+  ],
+  "year": 1998,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "malbolge",
+    "code": "(=<`#9]~6ZY32Vx/4Rs+0No-&Jk)\"Fh}|Bcy?`=*z]Kw%oG4UUS0/@-ejc(:'8dc\n"
+  },
+  "pageStatus": "planned"
+}

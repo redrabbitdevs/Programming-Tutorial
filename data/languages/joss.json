@@ -1,0 +1,18 @@
+{
+  "name": "JOSS",
+  "aliases": [
+    "Job Oriented Symbolic System"
+  ],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1959,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "joss",
+    "code": "PRINT \"Hello, World!\""
+  },
+  "pageStatus": "planned"
+}

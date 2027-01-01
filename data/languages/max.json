@@ -1,0 +1,20 @@
+{
+  "name": "Max",
+  "aliases": [
+    "Max/MSP",
+    "Max/MSP/Jitter",
+    "The Patcher"
+  ],
+  "paradigms": [
+    "visual",
+    "dataflow"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "max",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
