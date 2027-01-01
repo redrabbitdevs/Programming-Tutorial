@@ -1,0 +1,16 @@
+{
+  "name": "SYCL",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 2014,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "cpp",
+    "code": "#include <sycl/sycl.hpp>\nint main() {\n    sycl::queue q;\n    q.submit([](sycl::handler& h) {\n        h.host_task([] { std::cout << \"Hello, World!\\n\"; });\n    });\n    return 0;\n}\n"
+  },
+  "pageStatus": "planned"
+}

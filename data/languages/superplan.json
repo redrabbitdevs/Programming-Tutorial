@@ -1,0 +1,15 @@
+{
+  "name": "Superplan",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1972,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "superplan",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
