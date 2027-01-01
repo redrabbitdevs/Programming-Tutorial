@@ -1,0 +1,16 @@
+{
+  "name": "Prograph",
+  "aliases": [],
+  "paradigms": [
+    "visual",
+    "object-oriented"
+  ],
+  "year": 1988,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "prograph",
+    "code": "// Prograph is a visual object-oriented language — no console idiom\n"
+  },
+  "pageStatus": "planned"
+}
