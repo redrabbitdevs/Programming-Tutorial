@@ -9,7 +9,7 @@
   "year": 2012,
   "era": "2010s",
   "status": "active",
-  "tiobeRank": 23,
+  "tiobeRank": 26,
   "helloWorld": {
     "lang": "julia",
     "code": "print(\"Hello, World!\")\n"
