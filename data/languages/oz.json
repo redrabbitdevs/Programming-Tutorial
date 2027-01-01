@@ -1,0 +1,20 @@
+{
+  "name": "Oz",
+  "aliases": [
+    "Mozart",
+    "Mozart Programming System"
+  ],
+  "paradigms": [
+    "logic",
+    "concurrent",
+    "declarative"
+  ],
+  "year": 1997,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "oz",
+    "code": "thread {\n  printf(\"%s~n\", \"Hello, World!\")\n}\n"
+  },
+  "pageStatus": "planned"
+}

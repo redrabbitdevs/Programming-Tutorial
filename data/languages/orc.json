@@ -1,0 +1,16 @@
+{
+  "name": "Orc",
+  "aliases": [],
+  "paradigms": [
+    "dataflow",
+    "functional"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "orc",
+    "code": "\"Hello, World!\" >> stdout\n"
+  },
+  "pageStatus": "planned"
+}
