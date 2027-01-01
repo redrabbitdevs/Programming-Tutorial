@@ -1,0 +1,15 @@
+{
+  "name": "Legoscript",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "legoscript",
+    "code": "// Legoscript (LEGO Mindstorms RCX)\nLCDOUT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

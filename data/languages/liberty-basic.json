@@ -1,0 +1,15 @@
+{
+  "name": "Liberty BASIC",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2008,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "basic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

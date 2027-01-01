@@ -1,0 +1,16 @@
+{
+  "name": "Lasso",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "lasso",
+    "code": "<variable name=\"msg\">Hello, World!</variable>\n<%= $msg %>\n"
+  },
+  "pageStatus": "planned"
+}

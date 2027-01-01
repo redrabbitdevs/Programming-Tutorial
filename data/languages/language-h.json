@@ -1,0 +1,15 @@
+{
+  "name": "Language H",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "language-h",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}
