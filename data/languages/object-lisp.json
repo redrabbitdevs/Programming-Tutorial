@@ -1,0 +1,16 @@
+{
+  "name": "Object Lisp",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "functional"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lisp",
+    "code": "(format t \"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

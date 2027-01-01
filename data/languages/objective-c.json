@@ -1,6 +1,8 @@
 {
   "name": "Objective-C",
-  "aliases": [],
+  "aliases": [
+    "ObjC"
+  ],
   "paradigms": [
     "object-oriented"
   ],

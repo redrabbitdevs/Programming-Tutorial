@@ -1,0 +1,16 @@
+{
+  "name": "Obliq",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "event-driven"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "obliq",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

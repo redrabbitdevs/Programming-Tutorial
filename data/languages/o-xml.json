@@ -1,0 +1,15 @@
+{
+  "name": "O-XML",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "xml",
+    "code": "<o-xml>\n  Hello, World!\n</o-xml>\n"
+  },
+  "pageStatus": "planned"
+}

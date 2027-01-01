@@ -1,6 +1,8 @@
 {
   "name": "OCaml",
-  "aliases": [],
+  "aliases": [
+    "Objective Caml"
+  ],
   "paradigms": [
     "functional",
     "imperative"

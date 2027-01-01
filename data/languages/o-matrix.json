@@ -1,0 +1,16 @@
+{
+  "name": "O-Matrix",
+  "aliases": [],
+  "paradigms": [
+    "array",
+    "procedural"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "o-matrix",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
