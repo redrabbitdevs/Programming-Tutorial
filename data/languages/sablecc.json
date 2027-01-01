@@ -1,0 +1,15 @@
+{
+  "name": "SableCC",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1999,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "sablecc",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

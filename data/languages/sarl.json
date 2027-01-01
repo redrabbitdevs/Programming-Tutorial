@@ -1,0 +1,16 @@
+{
+  "name": "SARL",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 2011,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "sarl",
+    "code": "agent HelloWorld {\n    \"Hello, World!\"\n}\n"
+  },
+  "pageStatus": "planned"
+}
