@@ -1,0 +1,16 @@
+{
+  "name": "NetRexx",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 2004,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "netrexx",
+    "code": "say \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

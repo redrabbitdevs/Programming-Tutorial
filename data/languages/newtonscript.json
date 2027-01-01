@@ -1,0 +1,17 @@
+{
+  "name": "NewtonScript",
+  "aliases": [
+    "Newton Script"
+  ],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1993,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "newtonscript",
+    "code": "View(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Nial",
+  "aliases": [],
+  "paradigms": [
+    "array",
+    "functional"
+  ],
+  "year": 1984,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "nial",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
