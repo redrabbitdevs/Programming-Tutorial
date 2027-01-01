@@ -1,0 +1,15 @@
+{
+  "name": "PILOT",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1973,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "pilot",
+    "code": "BEGIN\n  SAY \"Hello, World!\"\nEND\n"
+  },
+  "pageStatus": "planned"
+}

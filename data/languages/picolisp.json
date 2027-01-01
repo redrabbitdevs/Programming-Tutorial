@@ -1,0 +1,16 @@
+{
+  "name": "Picolisp",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "procedural"
+  ],
+  "year": 1997,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "lisp",
+    "code": "(prinl \"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

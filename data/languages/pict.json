@@ -1,0 +1,15 @@
+{
+  "name": "Pict",
+  "aliases": [],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "pict",
+    "code": "image (\n  text \"Hello, World!\"\n)\n"
+  },
+  "pageStatus": "planned"
+}

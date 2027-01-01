@@ -1,0 +1,17 @@
+{
+  "name": "PDL",
+  "aliases": [
+    "Perl Data Language"
+  ],
+  "paradigms": [
+    "array"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "perl",
+    "code": "use PDL;\nprint \"Hello, World!\\n\";\n"
+  },
+  "pageStatus": "planned"
+}
