@@ -1,0 +1,17 @@
+{
+  "name": "RSL",
+  "aliases": [
+    "Robot Battle scripting language"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "rsl",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
