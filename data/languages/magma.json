@@ -1,0 +1,17 @@
+{
+  "name": "Magma",
+  "aliases": [
+    "Magma CAS"
+  ],
+  "paradigms": [
+    "imperative"
+  ],
+  "year": 1993,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "magma",
+    "code": "print \"Hello, World!\";\n"
+  },
+  "pageStatus": "planned"
+}

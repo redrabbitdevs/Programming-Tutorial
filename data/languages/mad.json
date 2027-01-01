@@ -1,0 +1,20 @@
+{
+  "name": "MAD",
+  "aliases": [
+    "Michigan Algorithm Decoder",
+    "Good Old Mad",
+    "GOM"
+  ],
+  "paradigms": [
+    "imperative",
+    "procedural"
+  ],
+  "year": 1959,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "mad",
+    "code": "PRINT 'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}

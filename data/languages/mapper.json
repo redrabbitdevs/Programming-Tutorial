@@ -1,0 +1,19 @@
+{
+  "name": "MAPPER",
+  "aliases": [
+    "Sperry MAPPER",
+    "MAPPER Systems",
+    "Unisys BIS"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1969,
+  "era": "1960s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "mapper",
+    "code": "PRINT 'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}
