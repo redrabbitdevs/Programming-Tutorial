@@ -1,0 +1,17 @@
+{
+  "name": "MAI Basic Four Business Basic",
+  "aliases": [
+    "Basic/Four"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1971,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "basic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "MATH-MATIC",
+  "aliases": [
+    "AT-3",
+    "Algebraic Translator 3"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1955,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "math-matic",
+    "code": "(1) WRITE AND EDIT A SERVO 4 .\n"
+  },
+  "pageStatus": "planned"
+}
