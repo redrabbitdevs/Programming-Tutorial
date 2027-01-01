@@ -1,0 +1,17 @@
+{
+  "name": "MHEG-5",
+  "aliases": [
+    "ISO/IEC 13522-5"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1997,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "xml",
+    "code": "<?xml version=\"1.0\"?>\n<document>\n  <mediaText>\n    <text>Hello, World!</text>\n  </mediaText>\n</document>\n"
+  },
+  "pageStatus": "planned"
+}

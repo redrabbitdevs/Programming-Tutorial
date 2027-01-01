@@ -1,0 +1,15 @@
+{
+  "name": "MIIS",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1968,
+  "era": "1960s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "miis",
+    "code": "WRITE \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

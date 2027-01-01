@@ -1,0 +1,16 @@
+{
+  "name": "Mercury",
+  "aliases": [],
+  "paradigms": [
+    "logic",
+    "functional"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "mercury",
+    "code": ":- module hello, function.\n\n:- show(\"Hello, World!\").\n"
+  },
+  "pageStatus": "planned"
+}
