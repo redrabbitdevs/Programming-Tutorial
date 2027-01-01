@@ -1,0 +1,18 @@
+{
+  "name": "Metal Shading Language",
+  "aliases": [
+    "Metal",
+    "MSL"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2014,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "metal",
+    "code": "#include <metal_stdlib>\nusing namespace metal;\n\nkernel void hello(device float *out, constant float *in,\n                  uint id [[thread_position_in_grid]]) {\n    out[id] = in[id];\n}\n"
+  },
+  "pageStatus": "planned"
+}
