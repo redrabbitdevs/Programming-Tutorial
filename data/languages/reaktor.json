@@ -1,0 +1,18 @@
+{
+  "name": "Reaktor",
+  "aliases": [
+    "Reaktor Core"
+  ],
+  "paradigms": [
+    "visual",
+    "procedural"
+  ],
+  "year": 2001,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "reaktor",
+    "code": "// Reaktor — modular sound-design environment, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

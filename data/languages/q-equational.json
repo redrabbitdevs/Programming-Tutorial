@@ -1,0 +1,17 @@
+{
+  "name": "Q",
+  "aliases": [
+    "Equational Q"
+  ],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 2010,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "q-equational",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

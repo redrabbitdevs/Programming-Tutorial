@@ -1,0 +1,17 @@
+{
+  "name": "RDQL",
+  "aliases": [
+    "RDF Data Query Language"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "rdql",
+    "code": "SELECT ?greeting WHERE { ?s ?p ?greeting . }\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "QVT",
+  "aliases": [
+    "MOF 2.0 QVT"
+  ],
+  "paradigms": [
+    "procedural",
+    "declarative"
+  ],
+  "year": 2008,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "qvt",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
