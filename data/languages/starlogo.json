@@ -1,0 +1,17 @@
+{
+  "name": "Starlogo",
+  "aliases": [],
+  "paradigms": [
+    "visual",
+    "procedural",
+    "functional"
+  ],
+  "year": 1984,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "starlogo",
+    "code": "write \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

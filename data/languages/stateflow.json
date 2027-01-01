@@ -1,0 +1,16 @@
+{
+  "name": "Stateflow",
+  "aliases": [],
+  "paradigms": [
+    "visual",
+    "procedural"
+  ],
+  "year": 1989,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "stateflow",
+    "code": "// Stateflow — state-diagram language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

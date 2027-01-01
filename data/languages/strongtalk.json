@@ -1,0 +1,17 @@
+{
+  "name": "Strongtalk",
+  "aliases": [
+    "Smalltalk-82"
+  ],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "smalltalk",
+    "code": "Transcript show: 'Hello, World!'; cr\n"
+  },
+  "pageStatus": "planned"
+}
