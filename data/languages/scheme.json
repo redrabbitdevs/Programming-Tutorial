@@ -1,0 +1,16 @@
+{
+  "name": "Scheme",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "procedural"
+  ],
+  "year": 1975,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "scheme",
+    "code": "(display \"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Sed",
+  "aliases": [
+    "sed"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1974,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "sed",
+    "code": "// sed — stream editor, no console idiom\ns/.*/Hello, World!/"
+  },
+  "pageStatus": "planned"
+}

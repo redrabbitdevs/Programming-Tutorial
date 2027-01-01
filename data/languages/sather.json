@@ -1,0 +1,15 @@
+{
+  "name": "Sather",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "sather",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

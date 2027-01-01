@@ -1,0 +1,16 @@
+{
+  "name": "Scilab",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "functional"
+  ],
+  "year": 1994,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "scilab",
+    "code": "disp(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

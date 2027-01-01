@@ -1,0 +1,16 @@
+{
+  "name": "Sawzall",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "procedural"
+  ],
+  "year": 2006,
+  "era": "2000s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "sawzall",
+    "code": "// Sawzall — text-processing pipeline language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

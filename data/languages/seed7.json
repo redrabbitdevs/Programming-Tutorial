@@ -1,0 +1,16 @@
+{
+  "name": "Seed7",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1994,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "seed7",
+    "code": "Write(\"Hello, World!\" + \"\\n\");\n"
+  },
+  "pageStatus": "planned"
+}

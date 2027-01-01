@@ -1,0 +1,15 @@
+{
+  "name": "Self",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 1987,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "self",
+    "code": "Transcript showln('Hello, World!')\n"
+  },
+  "pageStatus": "planned"
+}

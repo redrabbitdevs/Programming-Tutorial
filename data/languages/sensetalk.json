@@ -1,0 +1,15 @@
+{
+  "name": "SenseTalk",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1984,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "sensetalk",
+    "code": "say \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

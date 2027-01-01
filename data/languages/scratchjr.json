@@ -1,0 +1,16 @@
+{
+  "name": "ScratchJr",
+  "aliases": [],
+  "paradigms": [
+    "visual",
+    "procedural"
+  ],
+  "year": 2016,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "scratchjr",
+    "code": "when green flag clicked\nsay [Hello, World!] for 2 seconds\n"
+  },
+  "pageStatus": "planned"
+}
