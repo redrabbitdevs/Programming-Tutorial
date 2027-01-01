@@ -1,0 +1,17 @@
+{
+  "name": "QPL",
+  "aliases": [
+    "Quantum Programming Language"
+  ],
+  "paradigms": [
+    "functional"
+  ],
+  "year": 1995,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "qpl",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

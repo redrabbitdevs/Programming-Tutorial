@@ -1,0 +1,18 @@
+{
+  "name": "Q#",
+  "aliases": [
+    "Q Sharp"
+  ],
+  "paradigms": [
+    "functional",
+    "procedural"
+  ],
+  "year": 2016,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "qsharp",
+    "code": "using (qubit q = Qubit.AllocZero())\n{\n    Message(\"Hello, World!\");\n    Uncompute(q);\n}\n"
+  },
+  "pageStatus": "planned"
+}

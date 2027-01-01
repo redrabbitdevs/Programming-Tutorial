@@ -1,0 +1,15 @@
+{
+  "name": "QuakeC",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1996,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "c",
+    "code": "printf(\"Hello, World!\\n\");\n"
+  },
+  "pageStatus": "planned"
+}
