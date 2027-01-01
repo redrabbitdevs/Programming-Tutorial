@@ -1,0 +1,15 @@
+{
+  "name": "POWER",
+  "aliases": [],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "asm",
+    "code": "# POWER (IBM RS/6000 line) assembly — no portable console idiom\n.globl main\nmain:\n\tblr\n"
+  },
+  "pageStatus": "planned"
+}

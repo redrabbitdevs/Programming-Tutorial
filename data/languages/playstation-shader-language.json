@@ -1,0 +1,17 @@
+{
+  "name": "PlayStation Shader Language",
+  "aliases": [
+    "PSSL"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2006,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "playstation-shader-language",
+    "code": "// PSSL — HLSL-derived shading language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

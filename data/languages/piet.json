@@ -1,0 +1,15 @@
+{
+  "name": "Piet",
+  "aliases": [],
+  "paradigms": [
+    "imperative"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "piet",
+    "code": "// Piet — source is a PNG image of colored codels, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

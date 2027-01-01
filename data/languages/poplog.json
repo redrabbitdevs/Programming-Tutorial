@@ -1,0 +1,16 @@
+{
+  "name": "Poplog",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "functional"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "poplog",
+    "code": "(princ \"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

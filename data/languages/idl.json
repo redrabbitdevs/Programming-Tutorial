@@ -1,7 +1,8 @@
 {
   "name": "IDL",
   "aliases": [
-    "Interactive Data Language"
+    "Interactive Data Language",
+    "PV-Wave"
   ],
   "paradigms": [
     "procedural"
