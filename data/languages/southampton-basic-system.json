@@ -1,0 +1,15 @@
+{
+  "name": "Southampton BASIC System",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1980,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "southampton-basic-system",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

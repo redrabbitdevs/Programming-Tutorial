@@ -1,0 +1,15 @@
+{
+  "name": "QB64",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2015,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "qb64",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

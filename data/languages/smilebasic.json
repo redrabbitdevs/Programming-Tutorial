@@ -1,0 +1,15 @@
+{
+  "name": "SmileBASIC",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2013,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "smilebasic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
