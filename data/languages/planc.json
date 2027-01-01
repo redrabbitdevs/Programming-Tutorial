@@ -1,0 +1,16 @@
+{
+  "name": "PLANC",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1955,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "planc",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

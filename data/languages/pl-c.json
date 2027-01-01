@@ -1,0 +1,16 @@
+{
+  "name": "PL/C",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1974,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "pl-c",
+    "code": "int main() {\n  printf(\"Hello, World!\n\");\n  return 0;\n}\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "PL-11",
+  "aliases": [
+    "PL/11"
+  ],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1983,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "pl-11",
+    "code": "MAIN: PROCEDURE OPTIONS(MAIN);\n  PUT 'Hello, World!';\nEND;\n"
+  },
+  "pageStatus": "planned"
+}

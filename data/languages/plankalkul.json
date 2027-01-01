@@ -1,0 +1,18 @@
+{
+  "name": "Plankalkül",
+  "aliases": [
+    "Plankalkul",
+    "Plan Calculus"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1945,
+  "era": "1940s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "plankalkul",
+    "code": "BEGIN\n  Gib 'Hello, World!'\nENDE\n"
+  },
+  "pageStatus": "planned"
+}

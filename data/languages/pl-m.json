@@ -1,0 +1,16 @@
+{
+  "name": "PL/M",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "imperative"
+  ],
+  "year": 1965,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "pl-m",
+    "code": "OUTSTR 'Hello, World!';\n"
+  },
+  "pageStatus": "planned"
+}

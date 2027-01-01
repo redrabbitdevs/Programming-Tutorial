@@ -1,0 +1,15 @@
+{
+  "name": "Pizza",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 2000,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "pizza",
+    "code": "class Hello {\n  static void main(String[] args) {\n    System.out.println(\"Hello, World!\");\n  }\n}\n"
+  },
+  "pageStatus": "planned"
+}
