@@ -1,0 +1,16 @@
+{
+  "name": "KEE",
+  "aliases": [],
+  "paradigms": [
+    "logic",
+    "declarative"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "kee",
+    "code": "(output (text \"Hello, World!\"))\n"
+  },
+  "pageStatus": "planned"
+}
