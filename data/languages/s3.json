@@ -1,0 +1,17 @@
+{
+  "name": "S3",
+  "aliases": [
+    "S3 objects"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1985,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "s3",
+    "code": "cat(\"Hello, World!\\n\")\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "REXX",
+  "aliases": [
+    "Restrained Executive"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1979,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "rexx",
+    "code": "say \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

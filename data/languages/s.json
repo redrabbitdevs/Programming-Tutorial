@@ -1,0 +1,16 @@
+{
+  "name": "S",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "functional"
+  ],
+  "year": 1976,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "s",
+    "code": "cat(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}
