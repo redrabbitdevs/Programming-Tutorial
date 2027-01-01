@@ -1,0 +1,19 @@
+{
+  "name": "Lingo",
+  "aliases": [
+    "Director Lingo",
+    "Macromedia Lingo"
+  ],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1989,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lingo",
+    "code": "put \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
