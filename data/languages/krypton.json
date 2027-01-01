@@ -1,0 +1,15 @@
+{
+  "name": "KRYPTON",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1975,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "krypton",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,6 +1,8 @@
 {
   "name": "Kotlin",
-  "aliases": [],
+  "aliases": [
+    "kt"
+  ],
   "paradigms": [
     "object-oriented",
     "functional"

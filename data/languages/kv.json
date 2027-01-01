@@ -1,0 +1,15 @@
+{
+  "name": "Kv (Kivy)",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2011,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "kv",
+    "code": "Label:\n    text: \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
