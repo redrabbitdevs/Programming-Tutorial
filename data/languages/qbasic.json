@@ -1,0 +1,15 @@
+{
+  "name": "QBasic",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1991,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "qbasic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
