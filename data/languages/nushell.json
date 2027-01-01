@@ -1,0 +1,16 @@
+{
+  "name": "Nushell",
+  "aliases": [],
+  "paradigms": [
+    "declarative",
+    "functional"
+  ],
+  "year": 2020,
+  "era": "2020s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "nushell",
+    "code": "print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
