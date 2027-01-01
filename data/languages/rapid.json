@@ -1,0 +1,15 @@
+{
+  "name": "RAPID",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "rapid",
+    "code": "Print \"Hello, World!\";\n"
+  },
+  "pageStatus": "planned"
+}

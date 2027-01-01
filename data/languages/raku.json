@@ -1,0 +1,19 @@
+{
+  "name": "Raku",
+  "aliases": [
+    "Perl 6"
+  ],
+  "paradigms": [
+    "object-oriented",
+    "procedural",
+    "functional"
+  ],
+  "year": 2015,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "raku",
+    "code": "say \"Hello, World!\";\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Rapira",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1965,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "rapira",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
