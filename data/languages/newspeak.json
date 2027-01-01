@@ -1,0 +1,15 @@
+{
+  "name": "Newspeak",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 2009,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "smalltalk",
+    "code": "Transcript showCr: 'Hello, World!'\n"
+  },
+  "pageStatus": "planned"
+}
