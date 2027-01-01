@@ -1,0 +1,16 @@
+{
+  "name": "LotusScript",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 1989,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "lotusscript",
+    "code": "Sub Hello\n  Print \"Hello, World!\"\nEnd Sub\n"
+  },
+  "pageStatus": "planned"
+}

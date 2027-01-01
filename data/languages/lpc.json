@@ -1,0 +1,16 @@
+{
+  "name": "LPC",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "procedural"
+  ],
+  "year": 1987,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "lpc",
+    "code": "write(\"Hello, World!\\n\");\n"
+  },
+  "pageStatus": "planned"
+}

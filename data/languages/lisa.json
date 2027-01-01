@@ -1,0 +1,15 @@
+{
+  "name": "LISA",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1990,
+  "era": "1990s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "lisa",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

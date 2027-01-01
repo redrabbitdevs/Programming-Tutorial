@@ -1,0 +1,19 @@
+{
+  "name": "LiveCode",
+  "aliases": [
+    "LiveCode Script",
+    "HyperTalk"
+  ],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 2011,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "livecode",
+    "code": "answer \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lola",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2006,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lola",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
