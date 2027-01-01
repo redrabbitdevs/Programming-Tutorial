@@ -1,0 +1,17 @@
+{
+  "name": "Lucid",
+  "aliases": [
+    "Lucid Data"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1978,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "lucid",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

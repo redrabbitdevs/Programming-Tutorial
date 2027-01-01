@@ -1,0 +1,16 @@
+{
+  "name": "LYaPAS",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "functional"
+  ],
+  "year": 2010,
+  "era": "2010s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lypas",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}
