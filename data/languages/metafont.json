@@ -1,0 +1,17 @@
+{
+  "name": "Metafont",
+  "aliases": [
+    "MetaFont"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1981,
+  "era": "1980s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "metafont",
+    "code": "% Metafont — no console-output idiom; minimal program (best-effort)\nmode_setup := terminal;\nend\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "MetaPost",
+  "aliases": [
+    "Metapost"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1998,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "metapost",
+    "code": "label.btex(\"Hello, World!\", (0, 0));\nend\n"
+  },
+  "pageStatus": "planned"
+}

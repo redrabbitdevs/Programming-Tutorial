@@ -1,0 +1,18 @@
+{
+  "name": "Model 204",
+  "aliases": [
+    "M204",
+    "M204 language"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1965,
+  "era": "1960s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "model-204",
+    "code": "WRITE \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
