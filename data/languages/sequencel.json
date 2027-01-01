@@ -1,0 +1,16 @@
+{
+  "name": "SequenceL",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "functional"
+  ],
+  "year": 2005,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "sequencel",
+    "code": "print(\"Hello, World!\")\n"
+  },
+  "pageStatus": "planned"
+}

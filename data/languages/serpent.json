@@ -1,0 +1,16 @@
+{
+  "name": "Serpent",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "functional"
+  ],
+  "year": 2014,
+  "era": "2010s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "serpent",
+    "code": "contract Greeter:\n    def main()\n        print \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Short Code",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1957,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "short-code",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

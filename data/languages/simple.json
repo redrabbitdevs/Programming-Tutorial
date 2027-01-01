@@ -1,0 +1,17 @@
+{
+  "name": "SiMPLE",
+  "aliases": [
+    "SIMPLE"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1983,
+  "era": "1980s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "simple",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
