@@ -1,0 +1,17 @@
+{
+  "name": "OpenQASM",
+  "aliases": [
+    "QASM"
+  ],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 2011,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "qasm",
+    "code": "OPENQASM 3.0;\nqubit q;\n// Hello, World! — quantum assembly has no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Open Shading Language",
+  "aliases": [
+    "OSL"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 2009,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "osl",
+    "code": "void hello(output color C = white)\n{\n    C = white; // Hello, World! (shader — no console idiom)\n}\n"
+  },
+  "pageStatus": "planned"
+}

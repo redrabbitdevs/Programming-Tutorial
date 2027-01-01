@@ -1,0 +1,15 @@
+{
+  "name": "OptimJ",
+  "aliases": [],
+  "paradigms": [
+    "declarative"
+  ],
+  "year": 1994,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "java",
+    "code": "// OptimJ optimizes Java models — no console idiom (best-effort stub)\nclass Hello {\n    public static void main(String[] a) { /* optimization model */ }\n}\n"
+  },
+  "pageStatus": "planned"
+}

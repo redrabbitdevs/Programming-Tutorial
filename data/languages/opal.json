@@ -1,0 +1,16 @@
+{
+  "name": "Opal",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented",
+    "procedural"
+  ],
+  "year": 2020,
+  "era": "2020s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "opal",
+    "code": "puts \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

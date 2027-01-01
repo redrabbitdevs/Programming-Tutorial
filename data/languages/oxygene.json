@@ -1,0 +1,15 @@
+{
+  "name": "Oxygene",
+  "aliases": [],
+  "paradigms": [
+    "object-oriented"
+  ],
+  "year": 2011,
+  "era": "2010s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "oxygene",
+    "code": "System.Console.WriteLine('Hello, World!');\n"
+  },
+  "pageStatus": "planned"
+}
