@@ -1,0 +1,16 @@
+{
+  "name": "OpenCL",
+  "aliases": [],
+  "paradigms": [
+    "procedural",
+    "concurrent"
+  ],
+  "year": 2009,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "c",
+    "code": "// OpenCL kernels have no console idiom — minimal kernel (best-effort)\n__kernel void hello(__global float *out)\n{\n    out[get_global_id(0)] = 42.0f;\n}\n"
+  },
+  "pageStatus": "planned"
+}

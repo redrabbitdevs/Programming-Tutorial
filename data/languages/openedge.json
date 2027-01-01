@@ -1,0 +1,20 @@
+{
+  "name": "OpenEdge Advanced Business Language",
+  "aliases": [
+    "4GL",
+    "ABL",
+    "Progress 4GL"
+  ],
+  "paradigms": [
+    "procedural",
+    "object-oriented"
+  ],
+  "year": 1987,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "abl",
+    "code": "DISPLAY \"Hello, World!\".\n"
+  },
+  "pageStatus": "planned"
+}

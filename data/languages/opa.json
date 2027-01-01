@@ -1,0 +1,16 @@
+{
+  "name": "Opa",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "object-oriented"
+  ],
+  "year": 2004,
+  "era": "2000s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "opa",
+    "code": "let hello = fun () ->\n  print \"Hello, World!\"\nhello ()\n"
+  },
+  "pageStatus": "planned"
+}

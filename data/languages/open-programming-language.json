@@ -1,0 +1,17 @@
+{
+  "name": "Open Programming Language",
+  "aliases": [
+    "OPL"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1998,
+  "era": "1990s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "basic",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}
