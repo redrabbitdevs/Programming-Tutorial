@@ -1,7 +1,8 @@
 {
   "name": "Oberon",
   "aliases": [
-    "Oberon-2"
+    "Oberon-2",
+    "Seneca"
   ],
   "paradigms": [
     "procedural",
