@@ -1,5 +1,5 @@
 {
-  "name": "Q",
+  "name": "Q (equational programming language)",
   "aliases": [
     "Equational Q"
   ],
@@ -11,7 +11,7 @@
   "status": "active",
   "helloWorld": {
     "lang": "q-equational",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "// Q (equational) — functional language, no console idiom\n"
   },
   "pageStatus": "planned"
 }

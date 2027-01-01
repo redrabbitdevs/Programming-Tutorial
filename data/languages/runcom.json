@@ -2,15 +2,14 @@
   "name": "RUNCOM",
   "aliases": [],
   "paradigms": [
-    "procedural",
-    "assembly"
+    "procedural"
   ],
-  "year": 1972,
-  "era": "1970s",
+  "year": 1965,
+  "era": "1960s",
   "status": "historical",
   "helloWorld": {
     "lang": "runcom",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "// RUNCOM — CTSS batch scripting language, no console idiom\n"
   },
   "pageStatus": "planned"
 }

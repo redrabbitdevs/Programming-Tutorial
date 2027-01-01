@@ -12,7 +12,7 @@
   "status": "active",
   "helloWorld": {
     "lang": "qvt",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "// QVT — model transformation language, no console idiom\n"
   },
   "pageStatus": "planned"
 }

@@ -2,14 +2,15 @@
   "name": "SAC",
   "aliases": [],
   "paradigms": [
-    "procedural"
+    "functional",
+    "array"
   ],
   "year": 1990,
   "era": "1990s",
   "status": "historical",
   "helloWorld": {
     "lang": "sac",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "// SAC — functional array language, no console idiom\n"
   },
   "pageStatus": "planned"
 }

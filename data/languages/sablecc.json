@@ -9,7 +9,7 @@
   "status": "historical",
   "helloWorld": {
     "lang": "sablecc",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "// SableCC — parser generator specification language, no console idiom\n"
   },
   "pageStatus": "planned"
 }

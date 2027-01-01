@@ -9,7 +9,7 @@
   "status": "active",
   "helloWorld": {
     "lang": "sysquake",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "print(\"Hello, World!\")\n"
   },
   "pageStatus": "planned"
 }

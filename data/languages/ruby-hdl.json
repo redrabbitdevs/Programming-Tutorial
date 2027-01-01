@@ -1,5 +1,5 @@
 {
-  "name": "Ruby",
+  "name": "Ruby (hardware description language)",
   "aliases": [
     "Ruby HDL"
   ],
@@ -12,7 +12,7 @@
   "status": "historical",
   "helloWorld": {
     "lang": "ruby-hdl",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "puts \"Hello, World!\"\n"
   },
   "pageStatus": "planned"
 }

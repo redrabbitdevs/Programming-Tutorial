@@ -10,7 +10,7 @@
   "status": "historical",
   "helloWorld": {
     "lang": "retrieve",
-    "code": "PRINT \"Hello, World!\"\n"
+    "code": "// RETRIEVE — data query language, no console idiom\n"
   },
   "pageStatus": "planned"
 }
