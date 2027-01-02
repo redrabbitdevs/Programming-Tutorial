@@ -1,0 +1,17 @@
+{
+  "name": "Tensilica Instruction Extension",
+  "aliases": [
+    "TIE"
+  ],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 2001,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "tensilica-tie",
+    "code": "// TIE — Tensilica ISA extension language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

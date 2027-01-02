@@ -1,0 +1,16 @@
+{
+  "name": "Logtalk",
+  "aliases": [],
+  "paradigms": [
+    "logic",
+    "object-oriented"
+  ],
+  "year": 1993,
+  "era": "1990s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "logtalk",
+    "code": ":- module(hello, []).\n\nhello :-\n    format('Hello, World!~n', []).\n"
+  },
+  "pageStatus": "planned"
+}

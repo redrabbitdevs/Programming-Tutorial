@@ -1,0 +1,16 @@
+{
+  "name": "jq",
+  "aliases": [],
+  "paradigms": [
+    "functional",
+    "declarative"
+  ],
+  "year": 2009,
+  "era": "2000s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "jq",
+    "code": "jq '\"Hello, World!\"'\n"
+  },
+  "pageStatus": "planned"
+}

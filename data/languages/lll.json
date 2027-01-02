@@ -1,0 +1,17 @@
+{
+  "name": "LLL",
+  "aliases": [
+    "Ethereum Low-Level Language"
+  ],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 2016,
+  "era": "2010s",
+  "status": "legacy",
+  "helloWorld": {
+    "lang": "lll",
+    "code": "// LLL — Ethereum EVM low-level language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}
