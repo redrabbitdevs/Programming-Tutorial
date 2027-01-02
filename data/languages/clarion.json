@@ -1,6 +1,8 @@
 {
   "name": "Clarion",
-  "aliases": [],
+  "aliases": [
+    "TopSpeed"
+  ],
   "paradigms": [
     "procedural",
     "object-oriented"

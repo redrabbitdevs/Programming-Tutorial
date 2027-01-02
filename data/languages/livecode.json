@@ -2,7 +2,8 @@
   "name": "LiveCode",
   "aliases": [
     "LiveCode Script",
-    "HyperTalk"
+    "HyperTalk",
+    "Transcript"
   ],
   "paradigms": [
     "object-oriented",

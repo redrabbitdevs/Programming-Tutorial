@@ -1,0 +1,15 @@
+{
+  "name": "TeX",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1978,
+  "era": "1970s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "tex",
+    "code": "Hello, World!\n\\bye\n"
+  },
+  "pageStatus": "planned"
+}

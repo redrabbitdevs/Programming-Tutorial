@@ -1,0 +1,15 @@
+{
+  "name": "TELCOMP",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1964,
+  "era": "1960s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "telcomp",
+    "code": "PRINT \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

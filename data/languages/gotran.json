@@ -1,0 +1,15 @@
+{
+  "name": "GOTRAN",
+  "aliases": [],
+  "paradigms": [
+    "assembly"
+  ],
+  "year": 1959,
+  "era": "1950s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "gotran",
+    "code": "// GOTRAN — IBM 1620 assembly language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}

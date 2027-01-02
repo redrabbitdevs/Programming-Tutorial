@@ -1,0 +1,17 @@
+{
+  "name": "Tcl",
+  "aliases": [
+    "Tcl/Tk"
+  ],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1988,
+  "era": "1980s",
+  "status": "active",
+  "helloWorld": {
+    "lang": "tcl",
+    "code": "puts \"Hello, World!\"\n"
+  },
+  "pageStatus": "planned"
+}

@@ -1,6 +1,8 @@
 {
   "name": "AutoLISP",
-  "aliases": [],
+  "aliases": [
+    "Visual LISP"
+  ],
   "paradigms": [
     "functional",
     "procedural"

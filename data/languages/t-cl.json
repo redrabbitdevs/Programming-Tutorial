@@ -1,0 +1,15 @@
+{
+  "name": "TACL",
+  "aliases": [],
+  "paradigms": [
+    "procedural"
+  ],
+  "year": 1971,
+  "era": "1970s",
+  "status": "historical",
+  "helloWorld": {
+    "lang": "t-cl",
+    "code": "// TACL — time-shared ALGOL compiler language, no console idiom\n"
+  },
+  "pageStatus": "planned"
+}
